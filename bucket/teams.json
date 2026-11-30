@@ -1,10 +1,10 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Microsoft Teams CLI for AI agents and automation",
   "homepage": "https://github.com/osodevops/ms-teams-cli",
   "license": "MIT",
-  "architecture": { "64bit": { "url": "https://github.com/osodevops/ms-teams-cli/releases/download/v0.13.0/teams-v0.13.0-x86_64-pc-windows-msvc.zip", "hash": "c8ba3adac1858874dac6e3cb9efb4964e72f271aa23c14112182654eaf0c5db3" } },
-  "extract_dir": "teams-v0.13.0-x86_64-pc-windows-msvc",
+  "architecture": { "64bit": { "url": "https://github.com/osodevops/ms-teams-cli/releases/download/v0.14.0/teams-v0.14.0-x86_64-pc-windows-msvc.zip", "hash": "eed7386c854e8491fa9166bf20a71363666a997de7a37f1187ae44a3b2fa95b1" } },
+  "extract_dir": "teams-v0.14.0-x86_64-pc-windows-msvc",
   "bin": "bin\\teams.exe",
   "checkver": "github",
   "autoupdate": { "architecture": { "64bit": { "url": "https://github.com/osodevops/ms-teams-cli/releases/download/v$version/teams-v$version-x86_64-pc-windows-msvc.zip" } }, "extract_dir": "teams-v$version-x86_64-pc-windows-msvc" }
